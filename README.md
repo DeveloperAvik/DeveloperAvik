@@ -76,7 +76,9 @@ avik@root:~$ cat research
 ieee         7 papers published in 2026, all on IEEE Xplore
   journal      1 Q1 (indexed)
   conference   6 (security, AI)
-patents      10 in progress (healthcare blockchain, AI diagnostics, secure systems)
+patents      10 total (healthcare blockchain, AI diagnostics, secure systems)
+  filed        2 (IDs 202611063668, 202611033130)
+  in progress  8
 ```
 
 <!-- TODO: add paper titles + IEEE Xplore/DOI links, HackerOne stats, CVE IDs and writeup links here once available -->
